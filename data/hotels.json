@@ -1,0 +1,11 @@
+[
+  { "id": 1, "city": "Paris", "name": "Le Meurice", "rating": 5, "costPerNight": 950, "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", "budgetCategory": "Expensive" },
+  { "id": 2, "city": "Paris", "name": "Hotel Eiffel", "rating": 4, "costPerNight": 250, "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", "budgetCategory": "Medium" },
+  { "id": 3, "city": "Paris", "name": "Le Village Hostel", "rating": 3, "costPerNight": 40, "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", "budgetCategory": "Low Budget" },
+  { "id": 4, "city": "London", "name": "The Ritz London", "rating": 5, "costPerNight": 800, "image": "https://images.unsplash.com/photo-1551882547-ff40c0d5e9af?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", "budgetCategory": "Expensive" },
+  { "id": 5, "city": "London", "name": "Central Park Hotel", "rating": 3, "costPerNight": 150, "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", "budgetCategory": "Medium" },
+  { "id": 6, "city": "London", "name": "Wombat's City Hostel", "rating": 4, "costPerNight": 35, "image": "https://images.unsplash.com/photo-1522771731470-43b2dbce782c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", "budgetCategory": "Low Budget" },
+  { "id": 7, "city": "Venice", "name": "Gritti Palace", "rating": 5, "costPerNight": 950, "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", "budgetCategory": "Expensive" },
+  { "id": 8, "city": "Venice", "name": "Hotel Casanova", "rating": 3, "costPerNight": 120, "image": "https://images.unsplash.com/photo-1549294413-26f195200c16?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", "budgetCategory": "Medium" },
+  { "id": 9, "city": "Rome", "name": "The St. Regis Rome", "rating": 5, "costPerNight": 1100, "image": "https://images.unsplash.com/photo-1552528148-12ef880bc135?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", "budgetCategory": "Expensive" }
+]

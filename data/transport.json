@@ -1,0 +1,10 @@
+[
+  { "id": 1, "from": "London", "to": "Paris", "mode": "Flight", "airline": "British Airways (1st Class)", "cost": 850, "duration": "1h 15m", "departure": "10:00", "budgetCategory": "Expensive" },
+  { "id": 2, "from": "London", "to": "Paris", "mode": "Flight", "airline": "EasyJet", "cost": 150, "duration": "1h 20m", "departure": "14:30", "budgetCategory": "Medium" },
+  { "id": 3, "from": "London", "to": "Paris", "mode": "Bus", "airline": "FlixBus", "cost": 35, "duration": "8h 00m", "departure": "22:00", "budgetCategory": "Low Budget" },
+  { "id": 4, "from": "New York", "to": "London", "mode": "Flight", "airline": "Virgin Atlantic (Upper Class)", "cost": 3200, "duration": "7h 00m", "departure": "19:00", "budgetCategory": "Expensive" },
+  { "id": 5, "from": "New York", "to": "London", "mode": "Flight", "airline": "Delta (Economy)", "cost": 450, "duration": "7h 30m", "departure": "21:00", "budgetCategory": "Medium" },
+  { "id": 6, "from": "Rome", "to": "Venice", "mode": "Train", "airline": "Frecciarossa (Executive)", "cost": 180, "duration": "3h 45m", "departure": "09:00", "budgetCategory": "Expensive" },
+  { "id": 7, "from": "Rome", "to": "Venice", "mode": "Train", "airline": "Italo (Smart)", "cost": 65, "duration": "3h 50m", "departure": "11:00", "budgetCategory": "Medium" },
+  { "id": 8, "from": "Rome", "to": "Venice", "mode": "Bus", "airline": "Itabus", "cost": 15, "duration": "7h 30m", "departure": "23:00", "budgetCategory": "Low Budget" }
+]

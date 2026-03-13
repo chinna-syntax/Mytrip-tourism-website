@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyTrip - Budget Planner</title>
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+<body class="bg-light" style="display: flex; flex-direction: column; min-height: 100vh;">
+    <nav class="navbar">
+        <a href="/index.html" class="logo" style="text-decoration:none;">MyTrip</a>
+        <div class="nav-links">
+            <a href="/index.html">Home</a>
+            <a href="/hotels.html">Hotels</a>
+            <a href="/transport.html">Transport</a>
+            <a href="/budget-planner.html" style="color: var(--accent-orange);">Budget Planner</a>
+            <a href="#" id="nav-user" style="display:none; color: var(--accent-orange);"></a>
+        </div>
+    </nav>
+    <div class="container main-content animate-text">
+        <h1 class="page-title">Smart Budget Planner</h1>
+        <p style="margin-bottom: 2rem; color: var(--gray);">Estimate your total trip cost by selecting your preferred budget tiers.</p>
+        
+        <div class="budget-planner-grid">
+            <div class="budget-section">
+                <h2>Plan Your Trip</h2>
+                <form id="planner-form" style="margin-top:1.5rem;">
+                    <label style="font-weight:600; display:block; margin-bottom:0.5rem;">Starting Location</label>
+                    <input type="text" id="plan-from" class="form-select" placeholder="e.g. London" required>
+                    
+                    <label style="font-weight:600; display:block; margin-bottom:0.5rem;">Destination</label>
+                    <input type="text" id="plan-to" class="form-select" placeholder="e.g. Paris" required>
+                    
+                    <label style="font-weight:600; display:block; margin-bottom:0.5rem;">Transport Budget</label>
+                    <select id="plan-transport-tier" class="form-select">
+                        <option value="Expensive">Expensive (Luxury)</option>
+                        <option value="Medium" selected>Medium (Standard)</option>
+                        <option value="Low Budget">Low Budget (Economy/Bus)</option>
+                    </select>
+
+                    <label style="font-weight:600; display:block; margin-bottom:0.5rem;">Hotel Budget</label>
+                    <select id="plan-hotel-tier" class="form-select">
+                        <option value="Expensive">Expensive (5-Star)</option>
+                        <option value="Medium" selected>Medium (3-Star)</option>
+                        <option value="Low Budget">Low Budget (Hostel)</option>
+                    </select>
+                    
+                    <label style="font-weight:600; display:block; margin-bottom:0.5rem;">Nights to Stay</label>
+                    <input type="number" id="plan-nights" class="form-select" value="1" min="1" required>
+
+                    <button type="submit" class="btn btn-primary full-width mt-1">Calculate Estimate</button>
+                </form>
+            </div>
+
+            <div class="budget-section" style="background: var(--primary-blue); color: var(--white);">
+                <h2 style="color: var(--accent-orange);">Estimate Dashboard</h2>
+                <div id="planner-results" style="margin-top:1.5rem;">
+                    <p style="color:#b0c4de;">Enter your details and click calculate to see cost estimates for your chosen budget tiers.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="global-footer" style="margin-top:auto">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>About MyTrip</h3>
+                <p>We are a top-tier MNC tourism platform curating the most exceptional and dynamic travel experiences across the globe. Journey with excellence.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>Email: support@mytrip-premium.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Toll Free: 1800-VACA-TION</p>
+            </div>
+            <div class="footer-col">
+                <h3>Location</h3>
+                <p>MyTrip Global Headquarters</p>
+                <p>Bhimavaram, Andhra Pradesh</p>
+                <p>India - 534202</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 Kamadi Chinna. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="/js/app.js"></script>
+</body>
+</html>

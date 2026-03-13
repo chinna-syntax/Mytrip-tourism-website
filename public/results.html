@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyTrip - Search Results</title>
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+<body class="results-page bg-light" style="display: flex; flex-direction: column; min-height: 100vh;">
+    <nav class="navbar">
+        <a href="/index.html" class="logo" style="text-decoration:none;">MyTrip</a>
+        <div class="nav-links">
+            <a href="/index.html">Change Search</a>
+            <a href="/hotels.html">Hotels</a>
+            <a href="/transport.html">Transport</a>
+            <a href="/budget-planner.html">Budget Planner</a>
+            <a href="#" id="nav-user" style="display:none; color: var(--accent-orange);"></a>
+        </div>
+    </nav>
+    <div class="container main-content animate-text">
+        <h1 class="page-title">Search Results for: <span id="route-title"></span></h1>
+        
+        <div class="dashboard-grid">
+            <div class="left-col">
+                <section class="result-section">
+                    <h2>Available Transports</h2>
+                    <div id="transport-list" class="list-container">
+                        <!-- Transports will render here -->
+                    </div>
+                </section>
+
+                <section class="result-section">
+                    <h2>Suggested Hotels</h2>
+                    <div id="hotel-list" class="list-container grid-layout">
+                        <!-- Hotels will render here -->
+                    </div>
+                </section>
+            </div>
+
+            <div class="right-col">
+                <div class="summary-card sticky glass-panel dark-glass">
+                    <h2>Trip Summary</h2>
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>Selected Transport:</span>
+                            <span id="sum-transport-cost">$0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Selected Hotel:</span>
+                            <span id="sum-hotel-cost">$0</span>
+                        </div>
+                        <hr>
+                        <div class="summary-row total">
+                            <span>Total Estimated Cost:</span>
+                            <span id="sum-total" class="highlight-text">$0</span>
+                        </div>
+                        <button class="btn btn-accent full-width mt-1">Confirm Booking</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="global-footer" style="margin-top:auto">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>About MyTrip</h3>
+                <p>We are a top-tier MNC tourism platform curating the most exceptional and dynamic travel experiences across the globe. Journey with excellence.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>Email: support@mytrip-premium.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Toll Free: 1800-VACA-TION</p>
+            </div>
+            <div class="footer-col">
+                <h3>Location</h3>
+                <p>MyTrip Global Headquarters</p>
+                <p>Bhimavaram, Andhra Pradesh</p>
+                <p>India - 534202</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 Kamadi Chinna. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="/js/app.js"></script>
+</body>
+</html>
